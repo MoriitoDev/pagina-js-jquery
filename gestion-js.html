@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de elementos - JavaScript | Code Geass</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/gestion.css">
+</head>
+<body class="gestion-body">
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">
+            <span>Práctica Tema 9</span>
+            <span class="topbar-badge">JavaScript</span>
+        </a>
+        <nav class="topbar-nav" aria-label="Navegación principal">
+            <a href="index.html" class="topbar-link">Inicio</a>
+            <a href="gestion-jquery.html" class="topbar-link">Gestión jQuery</a>
+            <a href="gestion-js.html" class="topbar-link is-active">Gestión JS</a>
+            <a href="benchmark-jquery.html" class="topbar-link">Benchmark jQuery</a>
+            <a href="benchmark-js.html" class="topbar-link">Benchmark JS</a>
+        </nav>
+    </header>
+
+    <main class="gestion-main">
+        <section class="hero-header">
+            <div>
+                <span class="hero-kicker">Proyecto 1 · Temática Code Geass</span>
+                <h1>Gestión de elementos con JavaScript</h1>
+                <p>Versión equivalente en JavaScript puro. Elige un color para actualizar el fondo de las tarjetas y la paleta de toda la web. Añade, cambia entre Lelouch y C.C., elimina o resetea.</p>
+            </div>
+            <div class="counter-pill" aria-live="polite">
+                <span>Elementos visibles:</span>
+                <strong id="elements-count">0</strong>
+            </div>
+        </section>
+
+        <section class="panel" aria-labelledby="form-heading">
+            <h2 id="form-heading" class="panel-title">Formulario de control</h2>
+            <form id="controls-form" class="controls-form">
+                <div class="color-field">
+                    <label for="color-picker">Selecciona un color:</label>
+                    <input type="color" id="color-picker" name="color" value="#6c2bd9" aria-label="Color de fondo y tema">
+                    <span id="color-hex" class="color-hex">#6C2BD9</span>
+                </div>
+
+                <div class="actions-group">
+                    <button type="button" id="btn-apply-color" class="btn btn-primary">Cambiar color de fondo</button>
+                    <button type="button" id="btn-add-element" class="btn btn-secondary">Añadir más elementos</button>
+                    <button type="button" id="btn-reset" class="btn btn-ghost">Resetear</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel" aria-labelledby="elements-heading">
+            <h2 id="elements-heading" class="panel-title">Elementos</h2>
+            <div id="elements-grid" class="elements-grid"></div>
+        </section>
+    </main>
+
+    <script src="js/gestion-js.js"></script>
+</body>
+</html>

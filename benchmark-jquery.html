@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Benchmark - jQuery</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/benchmark.css">
+</head>
+<body class="benchmark-body">
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">
+            <span>Human Benchmark</span>
+            <span class="topbar-badge">jQuery</span>
+        </a>
+        <nav class="topbar-nav" aria-label="Navegación principal">
+            <a href="index.html" class="topbar-link">Inicio</a>
+            <a href="gestion-jquery.html" class="topbar-link">Gestión jQuery</a>
+            <a href="gestion-js.html" class="topbar-link">Gestión JS</a>
+            <a href="benchmark-jquery.html" class="topbar-link is-active">Benchmark jQuery</a>
+            <a href="benchmark-js.html" class="topbar-link">Benchmark JS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section
+            id="benchmark-stage"
+            class="benchmark-stage state-initial"
+            role="button"
+            tabindex="0"
+            aria-live="polite"
+            aria-label="Área del test de tiempo de reacción"
+        >
+            <div id="stage-icon" class="stage-icon" aria-hidden="true"></div>
+            <h1 id="stage-title" class="stage-title">Test de Reacción</h1>
+            <p id="stage-subtitle" class="stage-subtitle">Cuando la pantalla cambie a color rojo, pulsa lo más rápido que puedas.</p>
+            <div id="stage-cta" class="stage-pill-btn">Haz clic en cualquier lugar para empezar</div>
+        </section>
+
+        <section class="stats-section" aria-label="Estadísticas de la sesión">
+            <div class="stat-card">
+                <div class="stat-label">Último tiempo</div>
+                <div id="stat-last" class="stat-value">—</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Mejor marca</div>
+                <div id="stat-best" class="stat-value">—</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Media</div>
+                <div id="stat-avg" class="stat-value">—</div>
+            </div>
+
+            <div class="history-card">
+                <div class="history-header">
+                    <h2>Historial de intentos (jQuery)</h2>
+                    <button type="button" id="btn-reset-stats" class="btn-reset-stats">Limpiar historial</button>
+                </div>
+                <ul id="history-list" class="history-list">
+                    <li class="history-empty">Aún no has completado ningún intento.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/benchmark-jquery.js"></script>
+</body>
+</html>
